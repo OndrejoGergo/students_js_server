@@ -1,0 +1,19 @@
+{
+  "name": "03.12_dolg_gyak",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "module",
+
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
